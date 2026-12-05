@@ -2,18 +2,18 @@
   "app": "canal",
   "name": "Canal",
   "bundleId": "com.traffikweb.canal",
-  "version": "1.7.4",
-  "build": 27,
-  "url": "https://github.com/rayanesabi/traffik-apps/releases/download/canal-v1.7.4-b27/Canal-1.7.4-b27.zip",
-  "size": 15337319,
-  "sha256": "e4106b432a26e865d66c1000fc411f2479478fca986575fbcdcae9cd61317ceb",
-  "signature": "Rl3ZUJdfwFFDmwvm6WTLLOJsHilyzaeI1NJtiMAOqzIkdDtlX+96W7EWmFOLpPUPTnf+VhTfHKMnwzNe8kYuDg==",
-  "notes": "Aperçus de la barre de lecture : chaque épisode a enfin ses propres images (avant, une série entière partageait les mêmes : on voyait celles de l'épisode précédent). Pendant le chargement, l'image affichée est à 10 s près au maximum (avant : jusqu'à 1 minute d'écart). Lecteur : un clic sur l'image ne met plus pause, les boutons répondent au premier clic.",
+  "version": "1.7.5",
+  "build": 28,
+  "url": "https://github.com/rayanesabi/traffik-apps/releases/download/canal-v1.7.5-b28/Canal-1.7.5-b28.zip",
+  "size": 15359155,
+  "sha256": "2b3eeb1e5cc0eddb2362e2695a6108daaabec9b9432aee1a145ea38d4277d201",
+  "signature": "3aYBye/qAs/z7JfrzzN8RyqEz1OLAsMGK4Soh0CIvRrEM15f+7sebXGmAw/BDjxIE2+/G4J2bo7t2I/2xn9vDg==",
+  "notes": "Cadenas dans le lecteur, comme sur l'iPhone : un clic sur le cadenas (en haut à droite du lecteur, ou la touche L) bloque tout. Plus aucun clic ni touche n'agit (pause, Échap, flèches, fermeture), la vidéo continue. Pour déverrouiller : bouger la souris, puis cliquer sur le cadenas qui apparaît en bas. Aussi en TV en direct.",
   "minimumSystemVersion": "26.0",
   "archs": [
     "arm64"
   ],
-  "published": "2026-11-25T00:34:31Z",
+  "published": "2026-12-05T15:14:17Z",
   "signing": "developer-id",
   "trust": "developer-id-v1"
 }
