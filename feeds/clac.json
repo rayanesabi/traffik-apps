@@ -2,19 +2,19 @@
   "app": "clac",
   "name": "Clac",
   "bundleId": "com.traffikweb.clac",
-  "version": "1.3",
-  "build": 8,
-  "url": "https://github.com/rayanesabi/traffik-apps/releases/download/clac-v1.3-b8/Clac-1.3-b8.zip",
-  "size": 9012546,
-  "sha256": "033d0c158339b8be248aea2a5b3fb3e29a607f3191c35ad0aa6224b7545735ea",
-  "signature": "Jn0CG+eNSfwX4DP+k4rJvjQ/9GjAdMgzE4vreP0Fw1W2oBNxf3+NHhbmt0QcQh5LykTsyFx7JvG0BO6JBD79BA==",
-  "notes": "Nouveau : « Signaler un problème… » (menu Aide, panneau, Réglages) pour envoyer un bug à Rayane avec un diagnostic anonyme que vous pouvez relire ; si Clac plante, il vous propose d'envoyer le rapport au prochain lancement. Corrigé : « Réglages… » ferme la fenêtre de la barre des menus et amène les réglages devant à coup sûr.",
+  "version": "1.4",
+  "build": 9,
+  "url": "https://github.com/rayanesabi/traffik-apps/releases/download/clac-v1.4-b9/Clac-1.4-b9.zip",
+  "size": 11709841,
+  "sha256": "224d7081be7e5c9bbf1bc0890ddb48fcf2c70b21af07f2cf4b0777e5e0ca0e28",
+  "signature": "USBlg3YCmcXlH2tOxQ8v4kcjGD0DyjiVmloLk4WSeIIITnPaBLd26KkvTI6gJFAszxWYjvAV+zFFtHT+D8IZCA==",
+  "notes": "Nouveau : 13 claviers de plus, soit 19 vrais claviers enregistrés — linéaires crémeux et thocky (Velours, Galet, Leopold, Yellow), tactiles (Baby Kangaroo, Kinesis), clicky (Box Jade, Cherry Blue), rétro (IBM Model F, Unicomp Model M, Alps, machine à écrire Remington) et clavier MacBook. Le menu les range par famille, chacun s'écoute avant de le choisir. Crédits des sons dans les Réglages.",
   "minimumSystemVersion": "26.0",
   "archs": [
     "x86_64",
     "arm64"
   ],
-  "published": "2026-11-25T00:35:24Z",
+  "published": "2026-12-09T10:15:54Z",
   "signing": "developer-id",
   "trust": "developer-id-v1"
 }
