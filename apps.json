@@ -279,17 +279,17 @@
       "icon": "icons/orbe.png",
       "bundleId": "com.traffikweb.orbe",
       "version": "2.5",
-      "build": 202610270480,
-      "url": "https://github.com/rayanesabi/traffik-apps/releases/download/orbe-v2.5-b202610270480/Orbe-2.5-b202610270480.zip",
-      "size": 8590339,
-      "sha256": "534054c90a24f0b94eb95daf1f46f31e1bebabdfbf220be117eb419a44c6d7aa",
-      "signature": "YjwZm2I279/eQXjpu0kfThFEWHwFzchepTPDk3GPWfcmOSYvKZVXwnqLcErlNDdPfuC+G2e2rLY4ok0C79l6Dw==",
+      "build": 202610270481,
+      "url": "https://github.com/rayanesabi/traffik-apps/releases/download/orbe-v2.5-b202610270481/Orbe-2.5-b202610270481.zip",
+      "size": 8599798,
+      "sha256": "a7fbd2bd4251e4490a94ab51cf0b535ff34165d95c892cff1b4df9a892c95abb",
+      "signature": "YrJ/fD4wiGt7x3gD5q9kYNbwhDsw2V9jp/TDNF/6jjj8sm6ogdY5rnq4T3UII8zHnycP7uqX25LxW5YN+gk3AA==",
       "notes": "Nouveau : partagez un seul onglet ou la fenêtre d'Orbe dans Google Meet et les autres visios, sans partager tout l'écran. Coffre de mots de passe et de clés d'accès intégré (Réglages › Mots de passe) : import depuis Mots de passe d'Apple (fichier exporté), Arc ou CSV, remplissage et clés d'accès avec Touch ID, uniquement sur le bon site. Barre latérale fluide même avec des centaines d'onglets.",
       "minimumSystemVersion": "26.0",
       "archs": [
         "arm64"
       ],
-      "published": "2026-12-11T14:18:03Z",
+      "published": "2026-12-11T14:36:57Z",
       "signing": "developer-id",
       "trust": "developer-id-v1"
     },
