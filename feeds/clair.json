@@ -3,18 +3,18 @@
   "name": "Clair",
   "bundleId": "com.traffikweb.clair",
   "version": "3.6",
-  "build": 13,
-  "url": "https://github.com/rayanesabi/traffik-apps/releases/download/clair-v3.6-b13/Clair-3.6-b13.zip",
-  "size": 20311980,
-  "sha256": "15a919619e7bec80d7c7ac50126c6e5a8200d419a391de20d231602a5dd80f95",
-  "signature": "AG77sjYXuRQ4p30L+uR/k9LZoK55vPzyBg5x3fqv/7WZkL7OVtLBHZ/hWCkpof1e6DXMqgvk5Ulr6Z1U/wsRAA==",
+  "build": 14,
+  "url": "https://github.com/rayanesabi/traffik-apps/releases/download/clair-v3.6-b14/Clair-3.6-b14.zip",
+  "size": 12166479,
+  "sha256": "c78872853ca197fdab8d796b2dc6ddd16ecc25b6c5384a5dd1b8d682075ec688",
+  "signature": "0pCQuO+EXXet67krvzXNNq+GDhMpfMbEJR62+IdCsB9bpiZdciRtF+x+Mo2O8kU/4x5Bdsr1EUpa72oR3cLwAw==",
   "notes": "Nouveau : compression automatique (Rangement › Compression, désactivée par défaut). Les images, vidéos et PDF qui arrivent dans vos Téléchargements (ou un dossier choisi) sont allégés sans différence visible : même nom, même format, mêmes dimensions. Exemples : capture d'écran −80 %, PDF scanné −78 %, vidéo d'écran H.265 jusqu'à −95 %.\nL'original est gardé 7 jours : « Annuler » dans la petite bulle ou dans le journal le remet à l'identique. Jamais touchés : téléchargements en cours, fichiers iCloud absents du Mac, PDF signés ou à remplir, vidéos HDR, fichiers déjà présents. Pause automatique sur batterie faible. Exclusions par dossier, extension ou site d'origine.",
   "minimumSystemVersion": "26.0",
   "archs": [
     "x86_64",
     "arm64"
   ],
-  "published": "2026-11-25T00:44:08Z",
+  "published": "2026-12-12T08:04:52Z",
   "signing": "developer-id",
   "trust": "developer-id-v1"
 }
